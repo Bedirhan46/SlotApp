@@ -1,0 +1,8 @@
+{
+  "name": "bell-link-demo",
+  "version": "1.0.0",
+  "description": "Golden Bell Link Slot Machine Demo",
+  "scripts": {
+    "dev": "npx http-server ./"
+  }
+}
